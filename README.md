@@ -10,8 +10,9 @@ This project uses **Natural Language Processing (NLP)** techniques to analyze tw
 ---
 
 ## 📂 Files in this repository
-- `twitter_sentiment_analysis.ipynb` → Jupyter Notebook with complete code.  
-- `twitter_dataset.csv` → Dataset of tweets (if uploaded).  
+- `twitter_sentiment_analysis.ipynb` → google collab file with complete code.  
+- `twitter_dataset.csv` → https://www.kaggle.com/datasets/kazanova/sentiment140
+- the dataset file is too large to upload on github please copy the above dataset link and download the dataset file 
 
 
 
